@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main()
 {
-    int ch;
+    char ch;
 
     printf("Enter A Uppercase Alphabet: ");
     scanf("%c", &ch);
