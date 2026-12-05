@@ -1,0 +1,15 @@
+#include <stdio.h>
+int main()
+{
+	int n = 20;
+	int i;
+	for(i = 1; i <= n; i++)
+	{
+		if(i % 2 == 1){
+			continue;
+		}
+		printf("%d ",i);
+	}	
+	
+	return 0;
+}
