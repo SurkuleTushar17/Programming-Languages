@@ -1,0 +1,14 @@
+#include <stdio.h>
+#include <string.h>
+
+int main()
+{
+    char a[] = "Hello";
+    char b[20];
+
+    strcpy(b, a);
+
+    printf("Copied String: %s", b);
+
+    return 0;
+}
