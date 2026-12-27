@@ -8,6 +8,7 @@ A collection of programming fundamentals, syntax examples, and practice exercise
 | --- | --- |
 | `C Language/` | `basics/`, `operators/`, `conditionals/`, `loops/`, `functions/`, `arrays/`, `strings/`, `projects/`, `mastery/`, `hackerrank/` |
 | `JavaScript/` | `basics/`, `operators/`, `conditionals/`, `loops/`, `functions/`, `mastery/` |
+| `Python/` | `basics/`, `operators/`, `conditionals/`, `mastery/`, `hackerrank/` |
 | `HTML5/` | Standalone HTML document, text, list, and form examples |
 | `CSS3/` | Standalone CSS selector, layout, form, and styling examples |
 
@@ -24,6 +25,7 @@ Lessons are grouped by topic. Numbered mastery and challenge exercises retain th
 
 - C
 - JavaScript
+- Python
 - SQL
 - HTML5
 - CSS3
