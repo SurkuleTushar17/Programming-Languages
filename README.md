@@ -9,10 +9,10 @@ A collection of programming fundamentals, syntax examples, and practice exercise
 | `C Language/` | `basics/`, `operators/`, `conditionals/`, `loops/`, `functions/`, `arrays/`, `strings/`, `projects/`, `mastery/`, `hackerrank/` |
 | `JavaScript/` | `basics/`, `operators/`, `conditionals/`, `loops/`, `functions/`, `mastery/` |
 | `Python/` | `basics/`, `operators/`, `conditionals/`, `mastery/`, `hackerrank/` |
+| `SQL/` | `fundamentals/`, `queries/`, `practice/`, `hackerrank/` |
 | `HTML5/` | Standalone HTML document, text, list, and form examples |
 | `CSS3/` | Standalone CSS selector, layout, form, and styling examples |
 
-"SQL"| Database fundamentals, SQL queries, constraints, and practice
 Lessons are grouped by topic. Numbered mastery and challenge exercises retain their sequence and use descriptive prefixes where applicable.
 
 ## Goals
