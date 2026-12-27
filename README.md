@@ -7,9 +7,9 @@ A collection of programming fundamentals, syntax examples, and practice exercise
 | Directory | Organization |
 | --- | --- |
 | `C Language/` | `basics/`, `operators/`, `conditionals/`, `loops/`, `functions/`, `arrays/`, `strings/`, `projects/`, `mastery/`, `hackerrank/` |
+| `HTML5/` | Standalone HTML document, text, list, and form examples |
 | `CSS3/` | Standalone CSS selector, layout, form, and styling examples |
 
-"HTML5"| Web document structure, elements, forms, and semantic markup
 "JavaScript"| Programming fundamentals, conditions, loops, and scripting
 "SQL"| Database fundamentals, SQL queries, constraints, and practice
 Lessons are grouped by topic. Numbered mastery and challenge exercises retain their sequence and use descriptive prefixes where applicable.
@@ -23,7 +23,7 @@ Lessons are grouped by topic. Numbered mastery and challenge exercises retain th
 ## Technologies
 
 - C
-- HTML5
 - JavaScript
 - SQL
+- HTML5
 - CSS3
