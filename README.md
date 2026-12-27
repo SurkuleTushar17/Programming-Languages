@@ -6,8 +6,8 @@ A collection of programming fundamentals, syntax examples, and practice exercise
 
 | Directory | Organization |
 | --- | --- |
+| `C Language/` | `basics/`, `operators/`, `conditionals/`, `loops/`, `functions/`, `arrays/`, `strings/`, `projects/`, `mastery/`, `hackerrank/` |
 
-"C Language"| Procedural programming, programming logic, loops, functions, and problem solving
 "HTML5"| Web document structure, elements, forms, and semantic markup
 "CSS3"| Styling, layouts, backgrounds, forms, and visual presentation
 "JavaScript"| Programming fundamentals, conditions, loops, and scripting
